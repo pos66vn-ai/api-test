@@ -1,0 +1,39 @@
+{
+  "orders": [
+    {
+      "id": "ord_1779678086237_3vo2jck",
+      "data": {
+        "customerName": "Test User",
+        "items": [
+          {
+            "name": "Item 1",
+            "price": 100
+          }
+        ]
+      },
+      "syncedAt": "2026-05-25T03:01:26.237Z"
+    },
+    {
+      "id": "ord_1779678861771_43ccwu0",
+      "data": {
+        "customerName": "Nguyễn Văn A",
+        "phone": "0987654321",
+        "items": [
+          {
+            "name": "Laptop Gaming",
+            "qty": 1,
+            "price": 25000000
+          },
+          {
+            "name": "Chuột không dây",
+            "qty": 1,
+            "price": 500000
+          }
+        ],
+        "address": "123 Đường Lê Lợi, Quận 1, TP. HCM",
+        "notes": "Giao hàng giờ hành chính"
+      },
+      "syncedAt": "2026-05-25T03:14:21.771Z"
+    }
+  ]
+}
